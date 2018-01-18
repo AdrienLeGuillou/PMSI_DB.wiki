@@ -1,4 +1,3 @@
-# PMSI_DB
 Modèle de données pour l'exploitation des fichiers de transmission du PMSI
 
 ## Objectif
